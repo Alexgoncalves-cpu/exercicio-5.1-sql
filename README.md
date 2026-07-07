@@ -1,6 +1,6 @@
 # Exercício 5.1 — SQL por prompt
 
-Nome: Alex Gonçalves
+Nome: Alexandre Gonçalves
 
 ## Sobre
 
